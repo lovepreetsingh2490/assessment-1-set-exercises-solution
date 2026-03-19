@@ -1,0 +1,181 @@
+<!-- Web Accessibility Excercise -->
+<!-- LINK: https://github.com/BSU-web-dev/web-dev-i-24-25-lovepreetsingh2490/tree/main/assessment-1-set-exercises/exercise-4-web-accessibility -->
+
+<!-- STUDENT NAME: Lovepreet Singh -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Wondering Photographer</title>
+
+<style>
+    body {
+        font-family: Georgia, "Times New Roman", serif;
+        margin: 0;
+        background: #ffffff;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 40px;
+        margin-top: 20px;
+    }
+
+    p {
+        font-size: larger;
+    }
+
+    nav {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    nav a {
+        margin: 0 20px;
+        color: blue;
+        font-size: 18px;
+        text-decoration: underline;
+    }
+
+    .container {
+        width: 90%;
+        margin: auto;
+    }
+
+    /* Top Section */
+    .top-section {
+        display: flex;
+        gap: 30px;
+        margin-bottom: 30px;
+    }
+
+    .text {
+        flex: 1;
+        line-height: 1.6;
+        font-size: 16px;
+    }
+
+    .main-image {
+        flex: 1;
+    }
+
+    .main-image img {
+        width: 60%;
+    }
+
+    /* Gallery Grid */
+    .gallery {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    figure {
+        margin: 0;
+    }
+
+    .gallery img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+
+    .divider-line{
+        width: 20%;
+        display: block;
+        margin: 40px auto;
+    }
+
+    .footer{
+        text-align: center;
+        font-size: 14px;
+        margin-top: 40px;
+    }
+    
+    figcaption {
+        margin-top: 5px;
+    }
+
+    button {
+        margin-top: 5px;
+        padding: 5px;
+        cursor: pointer;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Wondering Photographer</h1>
+
+    <nav aria-label="Main navigation">
+        <a href="#">Home</a>
+        <a href="#">Blog</a>
+        <a href="#">About me</a>
+    </nav>
+</header>
+<!-- Line Divider  -->
+<img src="TheDivider.png" class="divider-line">
+
+<main class="container">
+
+    <!-- Top Section -->
+    <section class="top-section">
+        <article class="text">
+            <p>
+                This was from a fabulous trip to the coast of Greenland with my family.
+                The water was lovely – but very cold!
+            </p>
+
+            <p>
+                Another great photo from Greenland. It's a river valley where a glacier used to be.
+            </p>
+        </article>
+
+        <div class="main-image">
+            <img src="OceanPhoto.jpg" alt="View of the Greenland coast with calm sea">
+        </div>
+    </section>
+
+    <!-- Line Divider  -->
+<img src="TheDivider.png" class="divider-line">
+
+    <!-- Gallery Grid -->
+    <section class="gallery">
+
+        <figure>
+            <img src="BridgePhoto.jpg" alt="Golden Gate Bridge viewed from below against the sky">
+            <figcaption>
+                A picture of the Golden Gate Bridge. New York! New York!
+            </figcaption>
+            <button aria-label="Add bridge photo to basket">Add to basket</button>
+        </figure>
+
+        <figure>
+            <img src="ValleyPhoto.jpg" alt="River valley in Greenland formed by glacier">
+            <figcaption>
+                Another great photo from Greenland. It's a river valley where a glacier used to be.
+            </figcaption>
+            <button aria-label="Add valley photo to basket">Add to basket</button>
+        </figure>
+
+        <figure>
+            <img src="WaterfallPhoto.jpg" alt="Waterfall flowing into a pool surrounded by rocks">
+            <figcaption>
+                The waterfall made such a lovely sound. I could have fallen asleep!
+            </figcaption>
+            <button aria-label="Add waterfall photo to basket">Add to basket</button>
+        </figure>
+
+    </section>
+
+    <p class="footer">
+        Copyright The Wondering Photographer 2018.
+    </p>
+
+</main>
+
+</body>
+</html>
